@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Physics 12 — Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">PHYSICS<span>12</span></div>
+
+        <nav>
+            <a href="#volume1">Volume 1</a>
+            <a href="#volume2">Volume 2</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <p class="small-title">CLASS 12 PHYSICS</p>
+
+            <h1>Your Physics Notes.<br>
+                <span>All in one place.</span>
+            </h1>
+
+            <p class="description">
+                Quick access to your Physics notes, organized by volume and chapter.
+            </p>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search chapters..."
+                onkeyup="searchChapters()"
+            >
+
+        </section>
+
+
+        <!-- VOLUME 1 -->
+
+        <section class="volume" id="volume1">
+
+            <div class="volume-title">
+                <div>
+                    <p>VOLUME 01</p>
+                    <h2>Electrostatics → Electromagnetic Induction</h2>
+                </div>
+
+                <span>01</span>
+            </div>
+
+
+            <div class="chapter-grid">
+
+                <div class="chapter" data-name="Electric Charges and Fields"
+                     onclick="openPDF('pdfs/vol1/electric-charges.pdf')">
+
+                    <div class="chapter-number">01</div>
+
+                    <div>
+                        <h3>Electric Charges & Fields</h3>
+                        <p>Electrostatics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Electrostatic Potential and Capacitance"
+                     onclick="openPDF('pdfs/vol1/electrostatic-potential.pdf')">
+
+                    <div class="chapter-number">02</div>
+
+                    <div>
+                        <h3>Electrostatic Potential & Capacitance</h3>
+                        <p>Electrostatics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Current Electricity"
+                     onclick="openPDF('pdfs/vol1/current-electricity.pdf')">
+
+                    <div class="chapter-number">03</div>
+
+                    <div>
+                        <h3>Current Electricity</h3>
+                        <p>Electricity</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Moving Charges and Magnetism"
+                     onclick="openPDF('pdfs/vol1/moving-charges.pdf')">
+
+                    <div class="chapter-number">04</div>
+
+                    <div>
+                        <h3>Moving Charges & Magnetism</h3>
+                        <p>Magnetism</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Magnetism and Matter"
+                     onclick="openPDF('pdfs/vol1/magnetism-matter.pdf')">
+
+                    <div class="chapter-number">05</div>
+
+                    <div>
+                        <h3>Magnetism & Matter</h3>
+                        <p>Magnetism</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Electromagnetic Induction"
+                     onclick="openPDF('pdfs/vol1/electromagnetic-induction.pdf')">
+
+                    <div class="chapter-number">06</div>
+
+                    <div>
+                        <h3>Electromagnetic Induction</h3>
+                        <p>Electromagnetism</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- VOLUME 2 -->
+
+        <section class="volume" id="volume2">
+
+            <div class="volume-title">
+                <div>
+                    <p>VOLUME 02</p>
+                    <h2>Alternating Current → Semiconductor Electronics</h2>
+                </div>
+
+                <span>02</span>
+            </div>
+
+
+            <div class="chapter-grid">
+
+                <div class="chapter" data-name="Alternating Current"
+                     onclick="openPDF('pdfs/vol2/alternating-current.pdf')">
+
+                    <div class="chapter-number">07</div>
+
+                    <div>
+                        <h3>Alternating Current</h3>
+                        <p>Electromagnetism</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Electromagnetic Waves"
+                     onclick="openPDF('pdfs/vol2/electromagnetic-waves.pdf')">
+
+                    <div class="chapter-number">08</div>
+
+                    <div>
+                        <h3>Electromagnetic Waves</h3>
+                        <p>Electromagnetism</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Ray Optics and Optical Instruments"
+                     onclick="openPDF('pdfs/vol2/ray-optics.pdf')">
+
+                    <div class="chapter-number">09</div>
+
+                    <div>
+                        <h3>Ray Optics</h3>
+                        <p>Optics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Wave Optics"
+                     onclick="openPDF('pdfs/vol2/wave-optics.pdf')">
+
+                    <div class="chapter-number">10</div>
+
+                    <div>
+                        <h3>Wave Optics</h3>
+                        <p>Optics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Dual Nature of Radiation and Matter"
+                     onclick="openPDF('pdfs/vol2/dual-nature.pdf')">
+
+                    <div class="chapter-number">11</div>
+
+                    <div>
+                        <h3>Dual Nature of Radiation & Matter</h3>
+                        <p>Modern Physics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Atoms"
+                     onclick="openPDF('pdfs/vol2/atoms.pdf')">
+
+                    <div class="chapter-number">12</div>
+
+                    <div>
+                        <h3>Atoms</h3>
+                        <p>Modern Physics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Nuclei"
+                     onclick="openPDF('pdfs/vol2/nuclei.pdf')">
+
+                    <div class="chapter-number">13</div>
+
+                    <div>
+                        <h3>Nuclei</h3>
+                        <p>Modern Physics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+
+                <div class="chapter" data-name="Semiconductor Electronics"
+                     onclick="openPDF('pdfs/vol2/semiconductors.pdf')">
+
+                    <div class="chapter-number">14</div>
+
+                    <div>
+                        <h3>Semiconductor Electronics</h3>
+                        <p>Electronics</p>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Class 12 Physics Notes</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
